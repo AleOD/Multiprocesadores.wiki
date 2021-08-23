@@ -1,4 +1,4 @@
-Welcome to the Actividad1.4 wiki!
+Actividad1.4 WIKI
 
 En la carpeta se encuentran 2 archivos, uno con la presentación de los resultados y otro con el nombre de multihilo.c que corresponde al código del siguiente problema:
 
