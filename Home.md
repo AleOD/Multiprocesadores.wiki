@@ -5,7 +5,7 @@ En la carpeta se encuentran 2 archivos, uno con la presentación de los resultad
 Código de integral definida por método del trapecio (paralelizado) que define el número de threads óptimo para tres modelos de computadoras distintos usando 1x108 puntos en el intervalo de [0,1] de la función 4/(1+x^2) . Se muestra en tres diferentes gráficas la forma en que cada uno de los threads solicitados atiende el llamado de servicio en cada computadora.
 
 Compilación:
-1. gcc -f openmp multihilo.c -o multihilo
+1. gcc -fopenmp multihilo.c -o multihilo
 2. ./multihilo
 
 Ejecución del Código:
